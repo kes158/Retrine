@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.5-beta.3](https://github.com/kes158/Retrine/compare/v1.0.5-beta.3...v1.0.5-beta.3) (2026-12-25)
+
+
+### Fixes
+
+* 노래방 악기 볼륨·듀엣·Combined 모델과 무대 이식 ([1d82a31](https://github.com/kes158/Retrine/commit/1d82a31a66d3b8d4596448c1463e9f54992c0b5c))
+* 무대 공연장 이름 잘림과 노래방 문구 수정 ([e2bac45](https://github.com/kes158/Retrine/commit/e2bac450d618235ab98d6567057ea6d7a927c122))
+* 설정 화면·비디오 PiP·SponsorBlock 제보 이식 ([bf8f0e2](https://github.com/kes158/Retrine/commit/bf8f0e2c7c893a5b57c6e284d365b50b47f982d8))
+* 앨범·팟캐스트·좋아요·검색 페이지 디자인 이식 ([539f51e](https://github.com/kes158/Retrine/commit/539f51e80c6e7e9eab8d756a35379088236ff696))
+
 ## [1.0.5-beta.3](https://github.com/kes158/vitrine/compare/v1.0.5-beta.2...v1.0.5-beta.3) (2026-12-24)
 
 
